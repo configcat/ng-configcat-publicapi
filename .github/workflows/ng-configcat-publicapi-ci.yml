@@ -20,7 +20,7 @@ jobs:
           node-version: 24
 
       - name: Install dependencies
-        run: npm i
+        run: npm ci --ignore-scripts
 
       - name: Build
         run: npm run build
@@ -42,10 +42,10 @@ jobs:
 
       # Ensure npm 11.5.1 or later is installed
       - name: Update npm
-        run: npm install -g npm@latest
+        run: npm ci --ignore-scripts -g npm@latest
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci --ignore-scripts
 
       - name: Build
         run: npm run build
