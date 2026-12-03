@@ -10,9 +10,10 @@
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/ng-configcat-publicapi/ng-package.json"
+            "tsConfig": "projects/ng-configcat-publicapi/tsconfig.lib.json",
+            "outputPath": "dist/ng-configcat-publicapi"
           },
           "configurations": {
             "production": {
